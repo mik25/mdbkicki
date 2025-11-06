@@ -1,0 +1,26 @@
+{
+  "name": "stremio-mdbl-addon",
+  "version": "1.2.0",
+  "description": "Stremio Add-on Using MDBLISTS",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js"
+  },
+  "keywords": [
+    "stremio",
+    "addon",
+    "ufc",
+    "movies"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10",
+    "axios": "^0.27.2",
+    "winston": "^3.8.2",
+    "node-schedule": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
