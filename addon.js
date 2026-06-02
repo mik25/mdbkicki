@@ -22,7 +22,7 @@ const logger = winston.createLogger({
 
 const TMDB_API_KEY = 'f051e7366c6105ad4f9aafe4733d9dae';
 const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
-const KNABEN_ADDON_URL = 'https://knaben.miykmc.workers.dev';
+const KNABEN_ADDON_URL = 'https://torrentio-plus.miykmc.workers.dev';
 const CACHE_DIR = path.join(__dirname, 'cache');
 const CATALOG_CACHE_FILE = path.join(CACHE_DIR, 'catalog_cache.json');
 const META_CACHE_FILE = path.join(CACHE_DIR, 'meta_cache.json');
